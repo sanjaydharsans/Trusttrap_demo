@@ -1,0 +1,51 @@
+2026/11/11 17:55:45 [INFO] Packer version: 1.16.2 [go1.26.10 linux amd64]
+2026/11/11 17:55:45 [INFO] PACKER_CONFIG env var not set; checking the default config file path
+2026/11/11 17:55:45 [INFO] PACKER_CONFIG env var set; attempting to open config file: /home/sanjay/.packerconfig
+2026/11/11 17:55:45 [WARN] Config file doesn't exist: /home/sanjay/.packerconfig
+2026/11/11 17:55:45 [INFO] Setting cache directory: /home/sanjay/.cache/packer
+
+  on trusttrap.pkr.hcl line 2:
+   2: 2026/11/11 17:55:45 [INFO] PACKER_CONFIG env var not set; checking the default config file path
+
+The ";" character is not valid. Use newlines to separate arguments and blocks,
+and commas to separate items in collection values.
+
+Error: Invalid character
+
+  on trusttrap.pkr.hcl line 4:
+   4: 2026/11/11 17:55:45 [WARN] Config file doesn't exist: /home/sanjay/.packerconfig
+
+Single quotes are not valid. Use double quotes (") to enclose strings.
+
+Error: Argument or block definition required
+
+  on trusttrap.pkr.hcl line 1:
+   1: 2026/11/11 17:55:45 [INFO] Packer version: 1.16.2 [go1.26.10 linux amd64]
+
+An argument or block definition is required here.
+
+Error: Invalid character
+2026/11/11 17:55:45 [INFO] (telemetry) Finalizing.
+
+  on trusttrap.pkr.hcl line 2:
+   2: 2026/11/11 17:55:45 [INFO] PACKER_CONFIG env var not set; checking the default config file path
+
+The ";" character is not valid. Use newlines to separate arguments and blocks,
+and commas to separate items in collection values.
+
+Error: Invalid character
+
+  on trusttrap.pkr.hcl line 4:
+   4: 2026/11/11 17:55:45 [WARN] Config file doesn't exist: /home/sanjay/.packerconfig
+
+Single quotes are not valid. Use double quotes (") to enclose strings.
+
+Error: Argument or block definition required
+
+  on trusttrap.pkr.hcl line 1:
+   1: 2026/11/11 17:55:45 [INFO] Packer version: 1.16.2 [go1.26.10 linux amd64]
+
+An argument or block definition is required here.
+
+
+2026/11/11 17:55:46 waiting for all plugin processes to complete...

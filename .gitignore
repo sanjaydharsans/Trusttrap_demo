@@ -1,0 +1,13 @@
+iso/
+output/
+*.qcow2
+dependencies/
+config_student*.json
+flags_student*.txt
+weak
+weak.txt
+archive/
+*.log
+*.bak
+*.pid
+*.pdb
